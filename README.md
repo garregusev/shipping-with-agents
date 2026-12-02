@@ -36,6 +36,7 @@ spec ──► prompt ──► executor ──► review gate ──► accepta
 | [`rules/`](rules/) | Always-loaded project rules: engineering standards, git workflow, irreversible operations. |
 | [`templates/`](templates/) | Handover doc, decision record (ADR), and feature spec formats. |
 | [`case-studies/`](case-studies/) | Two shipped apps, the product decisions behind them, and what the process caught. |
+| [`plugins/context-checkpoint/`](plugins/context-checkpoint/) | Claude Code plugin: makes the agent write unsaved decisions, numbers and dead ends to the repo before auto-compaction loses them. |
 
 ## Why any of this exists
 
@@ -61,6 +62,8 @@ Three ideas do most of the work, and none of them are about prompting:
 3. **Make the rules mechanical.** A rule that depends on remembering it rots after the first context
    compaction. Session-start hooks that load state, stop-hooks that block on an un-updated handover, and
    a pre-push hook that runs the tests are worth more than any amount of good intention.
+   [`context-checkpoint`](plugins/context-checkpoint/) is one of these, packaged as a plugin: it makes the
+   agent save what it knows before compaction instead of hoping it remembers to.
 
 ## Using it
 
