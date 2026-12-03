@@ -1,0 +1,14 @@
+{
+  "name": "shipping-with-agents",
+  "description": "Claude Code plugins from the shipping-with-agents workflow.",
+  "owner": {
+    "name": "garregusev"
+  },
+  "plugins": [
+    {
+      "name": "context-checkpoint",
+      "source": "./plugins/context-checkpoint",
+      "description": "Makes Claude write unsaved decisions, numbers and dead ends to the repo's notes before auto-compaction replaces them with a lossy summary."
+    }
+  ]
+}

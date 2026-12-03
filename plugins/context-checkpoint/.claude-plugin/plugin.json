@@ -1,0 +1,10 @@
+{
+  "name": "context-checkpoint",
+  "version": "0.1.0",
+  "description": "Makes Claude write unsaved decisions, numbers and dead ends to the repo's notes before auto-compaction replaces them with a lossy summary.",
+  "author": {
+    "name": "garregusev"
+  },
+  "repository": "https://github.com/garregusev/shipping-with-agents",
+  "license": "MIT"
+}
